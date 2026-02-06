@@ -1,0 +1,19 @@
+h1{
+          background-color: rgb(236, 2, 2);
+          padding: 10px;
+          border: 10px solid black;
+           margin: 0px;
+}
+h2{
+          background-color: yellow;
+          padding: 10px;
+          border: 10px solid  black;
+          margin: 10px 200px 30px 100px;
+}
+
+h3{
+           background-color: blue;
+           padding: 10px;
+          border: 10px solid  black;
+          margin: 0;
+}
